@@ -2035,7 +2035,7 @@
                SPREAD 01 / 03: ABIGAIL'S CANVA SCRAPBOOK SPREAD 1
                (Clean background + High-Readability Student ID Card + Cute Handwritten Notes + Hover Jiggle!)
                ========================================================= -->
-          <div id="zine-spread-0" class="zine-spread-panel relative w-full aspect-[16/9] select-none z-10">
+          <div id="zine-spread-0" class="zine-spread-panel relative w-full aspect-[16/9] select-none z-10" style="container-type: inline-size;">
             <img src="photos/about me/canva_spread_1_bg.png?v=3"
                  alt="Abigail's About Me Scrapbook Spread 1"
                  class="w-full h-full object-contain block pointer-events-none">
@@ -2057,48 +2057,48 @@
                  style="--base-rot: -6deg;"
                  title="Blue beetle 🪲"></div>
 
-            <!-- YELLOW STICKY NOTE (INTERACTIVE 3 TRUTHS & A LIE QUIZ!) -->
-            <div class="jiggle-on-hover absolute left-[26.4%] top-[55.7%] w-[18.0%] h-[32.7%] z-25 flex flex-col justify-center px-[1.3%] py-[0.9%] cursor-default"
-                 style="--base-rot: 2.5deg;">
-              <div id="abi-quiz-box" class="w-full h-full flex flex-col justify-between text-left select-none overflow-y-auto pr-0.5">
+            <!-- YELLOW STICKY NOTE (INTERACTIVE 3 TRUTHS & A LIE QUIZ — NO JIGGLE, NO CUTOFF!) -->
+            <div class="absolute left-[26.8%] top-[56.4%] w-[17.4%] h-[31.8%] z-25 flex flex-col justify-between px-[1.0%] py-[0.8%] cursor-default"
+                 style="transform: rotate(1.5deg);">
+              <div id="abi-quiz-box" class="w-full h-full flex flex-col justify-between text-left select-none">
                 <div>
-                  <p class="font-cute font-bold text-stone-900 leading-none mb-[3%]"
-                     style="font-size: clamp(9px, 1.15vw, 17px);">
+                  <p class="font-script text-stone-900 leading-none"
+                     style="font-size: 1.55cqw; margin-bottom: 0.25cqw;">
                     3 truths &amp; a lie!
                   </p>
-                  <p class="font-cute text-stone-700 leading-none mb-[4%]"
-                     style="font-size: clamp(7px, 0.82vw, 12px);">
-                    pick the lie 👀
+                  <p class="font-cute font-bold text-stone-700 leading-none"
+                     style="font-size: 0.92cqw; margin-bottom: 0.55cqw;">
+                    pick the lie:
                   </p>
-                  <div class="flex flex-col gap-[2px] sm:gap-[3px]">
+                  <div class="flex flex-col" style="gap: 0.38cqw;">
                     <button type="button" onclick="checkAbiQuiz(this, false)"
-                            class="abi-quiz-opt flex items-start gap-1 text-left font-cute font-bold text-stone-900 hover:text-[#1800ad] leading-[1.12] transition-colors"
-                            style="font-size: clamp(7px, 0.88vw, 13px);">
+                            class="abi-quiz-opt flex items-start gap-[0.35cqw] text-left font-cute font-bold text-stone-900 hover:text-[#1800ad] transition-colors"
+                            style="font-size: 0.98cqw; line-height: 1.15cqw;">
                       <span class="abi-quiz-box inline-block flex-shrink-0">☐</span>
                       <span>i play the drums</span>
                     </button>
                     <button type="button" onclick="checkAbiQuiz(this, false)"
-                            class="abi-quiz-opt flex items-start gap-1 text-left font-cute font-bold text-stone-900 hover:text-[#1800ad] leading-[1.12] transition-colors"
-                            style="font-size: clamp(7px, 0.88vw, 13px);">
+                            class="abi-quiz-opt flex items-start gap-[0.35cqw] text-left font-cute font-bold text-stone-900 hover:text-[#1800ad] transition-colors"
+                            style="font-size: 0.98cqw; line-height: 1.15cqw;">
                       <span class="abi-quiz-box inline-block flex-shrink-0">☐</span>
-                      <span>i collect "creepy" dolls (they're cute!)</span>
+                      <span>i collect "creepy" dolls</span>
                     </button>
                     <button type="button" onclick="checkAbiQuiz(this, true)"
-                            class="abi-quiz-opt flex items-start gap-1 text-left font-cute font-bold text-stone-900 hover:text-[#1800ad] leading-[1.12] transition-colors"
-                            style="font-size: clamp(7px, 0.88vw, 13px);">
+                            class="abi-quiz-opt flex items-start gap-[0.35cqw] text-left font-cute font-bold text-stone-900 hover:text-[#1800ad] transition-colors"
+                            style="font-size: 0.98cqw; line-height: 1.15cqw;">
                       <span class="abi-quiz-box inline-block flex-shrink-0">☐</span>
                       <span>dropped my camera in lake ontario</span>
                     </button>
                     <button type="button" onclick="checkAbiQuiz(this, false)"
-                            class="abi-quiz-opt flex items-start gap-1 text-left font-cute font-bold text-stone-900 hover:text-[#1800ad] leading-[1.12] transition-colors"
-                            style="font-size: clamp(7px, 0.88vw, 13px);">
+                            class="abi-quiz-opt flex items-start gap-[0.35cqw] text-left font-cute font-bold text-stone-900 hover:text-[#1800ad] transition-colors"
+                            style="font-size: 0.98cqw; line-height: 1.15cqw;">
                       <span class="abi-quiz-box inline-block flex-shrink-0">☐</span>
                       <span>i can do bird calls</span>
                     </button>
                   </div>
                 </div>
-                <p id="abi-quiz-result" class="font-cute font-bold leading-[1.1] mt-[3%] min-h-[1.1em]"
-                   style="font-size: clamp(7px, 0.84vw, 12.5px);"></p>
+                <p id="abi-quiz-result" class="font-cute font-bold"
+                   style="font-size: 0.94cqw; line-height: 1.1cqw; min-height: 1.1cqw;"></p>
               </div>
             </div>
 
@@ -2108,16 +2108,15 @@
                  style="--base-rot: 1.5deg;"
                  class="jiggle-on-hover absolute left-[56.5%] top-[5.5%] w-[35.5%] h-[49.5%] cursor-pointer z-20 rounded"></div>
 
-            <!-- BOTTOM-RIGHT SPIRAL NOTEBOOK UNDER WINE PHOTO (WHY PHOTOJOURNALISM!) -->
-            <div class="jiggle-on-hover absolute left-[55.6%] top-[63.2%] w-[38.6%] h-[30.5%] z-25 flex flex-col justify-center pl-[2.2%] pr-[8.5%] py-[1.2%]"
-                 style="--base-rot: 1.2deg;">
-              <p class="font-cute font-bold text-[#1800ad] leading-none mb-[2%]"
-                 style="font-size: clamp(10px, 1.3vw, 19px);">
+            <!-- BOTTOM-RIGHT LINED PAPER UNDER WINE PHOTO (ALIGNED TO BLUE RULED LINES, NO JIGGLE!) -->
+            <div class="absolute left-[58.2%] top-[61.4%] w-[33.5%] h-[32.0%] z-25 text-left">
+              <p class="font-cute font-bold text-[#1800ad]"
+                 style="font-size: 1.48cqw; line-height: 1.77cqw;">
                 why photojournalism? ★
               </p>
-              <p class="font-cute font-bold text-stone-900 leading-[1.22]"
-                 style="font-size: clamp(7.5px, 1.02vw, 15px);">
-                hi, i'm abigail — a 4th-year politics student at tmu. my older sister went to photo school &amp; i've always loved shooting with her, so mixing news with a camera felt right. i love telling stories (fiction &amp; non-fiction), and a creative elective is my favourite escape from essays to scratch that creative itch.
+              <p class="font-cute font-bold text-stone-900"
+                 style="font-size: 1.24cqw; line-height: 1.77cqw;">
+                hi, i'm abigail — a 4th-year politics student at tmu. my older sister went to photo school &amp; i've always loved shooting with her, so mixing news with a camera felt right. i love telling stories (fiction &amp; non-fiction), and creative electives are my favourite escape from essays to scratch that creative itch.
               </p>
             </div>
           </div>
@@ -2126,7 +2125,7 @@
                SPREAD 02 / 03: ABIGAIL'S CANVA SCRAPBOOK SPREAD 2
                (Clickable Polaroids + Hover Jiggle!)
                ========================================================= -->
-          <div id="zine-spread-1" class="zine-spread-panel is-inactive-spread relative w-full aspect-[16/9] select-none z-10">
+          <div id="zine-spread-1" class="zine-spread-panel is-inactive-spread relative w-full aspect-[16/9] select-none z-10" style="container-type: inline-size;">
             <img src="photos/about me/canva_spread_2.png?v=3"
                  alt="Abigail's Scrapbook Spread 2"
                  class="w-full h-full object-contain block pointer-events-none">
@@ -2137,36 +2136,35 @@
                  title="★ shiny star!"></div>
 
             <!-- BROWN KRAFT BANNER HEADER FOR SPREAD 2 -->
-            <div class="pointer-events-none absolute left-[6.5%] top-[7.5%] w-[35.0%] h-[21.5%] z-20 flex flex-col items-center justify-center text-center px-[1.5%]"
-                 style="transform: rotate(-3.2deg);">
-              <p class="font-cute font-bold text-stone-900 leading-none"
-                 style="font-size: clamp(13px, 2.25vw, 33px);">
+            <div class="pointer-events-none absolute left-[7.2%] top-[7.8%] w-[33.5%] h-[20.5%] z-20 flex flex-col items-center justify-center text-center"
+                 style="transform: rotate(-3.0deg);">
+              <p class="font-script text-stone-900 leading-none tracking-wide"
+                 style="font-size: 3.15cqw;">
                 fav shoots &amp; stories ★
               </p>
-              <p class="font-cute font-bold text-stone-800/80 leading-tight mt-[1.5%]"
-                 style="font-size: clamp(7.5px, 0.95vw, 14px);">
-                (click the polaroids to open the books!)
+              <p class="font-cute font-bold text-stone-800/85 leading-none"
+                 style="font-size: 1.08cqw; margin-top: 0.45cqw;">
+                click the polaroids to open the books!
               </p>
             </div>
 
-            <!-- BOTTOM-LEFT VERTICAL LINED NOTEBOOK SHEET (FAV ASSIGNMENTS & SHOOTS!) -->
-            <div class="jiggle-on-hover absolute left-[5.5%] top-[42.8%] w-[21.5%] h-[41.5%] z-25 flex flex-col justify-start pl-[2.2%] pr-[1.4%] pt-[2.2%] pb-[14%] overflow-y-auto"
-                 style="--base-rot: -1.2deg;">
-              <p class="font-cute font-bold text-[#d93813] leading-none mb-[2%]"
-                 style="font-size: clamp(8.5px, 1.08vw, 16px);">
+            <!-- BOTTOM-LEFT VERTICAL LINED NOTEBOOK SHEET (ALIGNED TO BLUE LINES, NO JIGGLE, NO SCROLL!) -->
+            <div class="absolute left-[6.8%] top-[38.9%] w-[20.4%] h-[42.0%] z-25 text-left">
+              <p class="font-cute font-bold text-[#d93813]"
+                 style="font-size: 1.32cqw; line-height: 2.02cqw;">
                 photo essay 🏠
               </p>
-              <p class="font-cute font-bold text-stone-900 leading-[1.18] mb-[6%]"
-                 style="font-size: clamp(7px, 0.92vw, 13.5px);">
-                loved personifying a neighbourhood right between fiction &amp; non-fiction. that purple house screams at me to tell its story every time i walk by.
+              <p class="font-cute font-bold text-stone-900"
+                 style="font-size: 1.06cqw; line-height: 2.02cqw;">
+                personifying a neighbourhood between fiction &amp; non-fiction. that purple house screams to tell its story.
               </p>
-              <p class="font-cute font-bold text-[#265c3a] leading-none mb-[2%]"
-                 style="font-size: clamp(8.5px, 1.08vw, 16px);">
+              <p class="font-cute font-bold text-[#265c3a]"
+                 style="font-size: 1.32cqw; line-height: 2.02cqw;">
                 environment 🛹
               </p>
-              <p class="font-cute font-bold text-stone-900 leading-[1.18]"
-                 style="font-size: clamp(7px, 0.92vw, 13.5px);">
-                just walking around with friends &amp; capturing one of them doing what he loves — telling his story through photos.
+              <p class="font-cute font-bold text-stone-900"
+                 style="font-size: 1.06cqw; line-height: 2.02cqw;">
+                walking around with friends &amp; capturing one doing what he loves, telling his story in frames.
               </p>
             </div>
 
@@ -2207,38 +2205,37 @@
                SPREAD 03 / 03: ABIGAIL'S CANVA SCRAPBOOK SPREAD 3
                ("Coming Soon ..." Postcard & Notebook)
                ========================================================= -->
-          <div id="zine-spread-2" class="zine-spread-panel is-inactive-spread relative w-full aspect-[16/9] select-none z-10">
+          <div id="zine-spread-2" class="zine-spread-panel is-inactive-spread relative w-full aspect-[16/9] select-none z-10" style="container-type: inline-size;">
             <img src="photos/about me/canva_spread_3.png?v=3"
                  alt="Abigail's Scrapbook Spread 3"
                  class="w-full h-full object-contain block pointer-events-none">
 
-            <!-- LEFT HORIZONTAL VINTAGE POSTCARD (POSTCARD FROM TORONTO SIGN-OFF!) -->
-            <div class="jiggle-on-hover absolute left-[6.5%] top-[48.0%] w-[37.5%] h-[42.0%] z-25 grid grid-cols-2 gap-[4%] px-[2.4%] py-[2.8%]"
-                 style="--base-rot: -1.0deg;">
-              <!-- Left Message Side -->
-              <div class="flex flex-col justify-end pb-[4%] pr-[2%] text-left">
-                <p class="font-cute font-bold text-[#be185d] leading-none mb-[5%]"
-                   style="font-size: clamp(9px, 1.25vw, 18px);">
-                  wish you were here! 💌
+            <!-- LEFT HORIZONTAL VINTAGE POSTCARD (MESSAGE SIDE — NO JIGGLE!) -->
+            <div class="absolute left-[7.6%] top-[57.5%] w-[16.4%] h-[28.0%] z-25 flex flex-col justify-between text-left">
+              <div>
+                <p class="font-script text-[#be185d] leading-none"
+                   style="font-size: 1.75cqw; margin-bottom: 0.6cqw;">
+                  wish you were here!
                 </p>
-                <p class="font-cute font-bold text-stone-900 leading-[1.2] mb-[6%]"
-                   style="font-size: clamp(7.5px, 0.98vw, 14.5px);">
+                <p class="font-cute font-bold text-stone-900"
+                   style="font-size: 1.12cqw; line-height: 1.45cqw;">
                   thanks for flipping through my little corner of toronto.
                 </p>
-                <p class="font-cute font-bold text-stone-800 leading-none"
-                   style="font-size: clamp(8px, 1.05vw, 15.5px);">
-                  — abigail &amp; gilbert 🐾
-                </p>
               </div>
-              <!-- Right Address Lines Side -->
-              <div class="flex flex-col justify-end pb-[6%] pl-[4%] text-left">
-                <p class="font-cute font-bold text-stone-900 leading-[1.55]"
-                   style="font-size: clamp(7.5px, 0.96vw, 14px);">
-                  Abigail Morra<br>
-                  TMU • Toronto, ON<br>
-                  abigail.morra@torontomu.ca
-                </p>
-              </div>
+              <p class="font-cute font-bold text-stone-800"
+                 style="font-size: 1.15cqw; line-height: 1.3cqw;">
+                — abigail &amp; gilbert 🐾
+              </p>
+            </div>
+
+            <!-- POSTCARD RIGHT SIDE (ALIGNED EXACTLY ON THE 4 PRINTED ADDRESS LINES!) -->
+            <div class="absolute left-[26.7%] top-[67.6%] w-[16.8%] h-[18.0%] z-25 text-left">
+              <p class="font-cute font-bold text-stone-900"
+                 style="font-size: 1.1cqw; line-height: 2.08cqw;">
+                Abigail Morra<br>
+                TMU • Toronto, ON<br>
+                abigail.morra@torontomu.ca
+              </p>
             </div>
 
             <!-- TOP-RIGHT CHECKERED DISCO BALL (JIGGLES ON HOVER!) -->
@@ -2246,24 +2243,23 @@
                  style="--base-rot: 5deg;"
                  title="Disco ball 🪩✨"></div>
 
-            <!-- RIGHT SPIRAL NOTEBOOK (WHAT I LEARNED & WHAT'S NEXT!) -->
-            <div class="jiggle-on-hover absolute left-[54.8%] top-[22.5%] w-[34.2%] h-[66.5%] z-25 flex flex-col justify-center pl-[4.2%] pr-[4.5%] pt-[6%] pb-[3%]"
-                 style="--base-rot: 1.4deg;">
-              <p class="font-cute font-bold text-[#1800ad] leading-tight mb-[4%]"
-                 style="font-size: clamp(11px, 1.55vw, 23px);">
-                what i learned &amp; what's next 🪩
+            <!-- RIGHT LINED NOTEBOOK (ALIGNED EXACTLY TO BLUE RULED LINES, NO JIGGLE!) -->
+            <div class="absolute left-[59.6%] top-[21.1%] w-[31.2%] h-[63.5%] z-25 text-left">
+              <p class="font-script text-[#1800ad]"
+                 style="font-size: 2.25cqw; line-height: 2.65cqw;">
+                what i learned &amp; next 🪩
               </p>
-              <p class="font-cute font-bold text-stone-900 leading-[1.3] mb-[5%]"
-                 style="font-size: clamp(8.5px, 1.15vw, 17px);">
-                this class taught me it's way harder to capture an unposed moment than i ever thought — you really have to slow down, watch, and wait for it.
+              <p class="font-cute font-bold text-stone-900"
+                 style="font-size: 1.38cqw; line-height: 2.65cqw;">
+                this class taught me it's way harder to catch an unposed moment than i ever thought — you have to slow down and wait for it.
               </p>
-              <p class="font-cute font-bold text-stone-900 leading-[1.3] mb-[5%]"
-                 style="font-size: clamp(8.5px, 1.15vw, 17px);">
-                somewhere along the way, i started noticing stories everywhere in everyday toronto.
+              <p class="font-cute font-bold text-stone-900"
+                 style="font-size: 1.38cqw; line-height: 2.65cqw; margin-top: 2.65cqw;">
+                after taking this class, i started noticing stories everywhere in everyday toronto.
               </p>
-              <p class="font-cute font-bold text-stone-900 leading-[1.3]"
-                 style="font-size: clamp(8.5px, 1.15vw, 17px);">
-                i loved telling stories through photos and definitely want to keep carrying a camera wherever i go next ★
+              <p class="font-cute font-bold text-stone-900"
+                 style="font-size: 1.38cqw; line-height: 2.65cqw; margin-top: 2.65cqw;">
+                i loved telling stories through photos and want to keep carrying a camera wherever i go next ★
               </p>
             </div>
           </div>
