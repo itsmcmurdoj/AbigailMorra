@@ -602,6 +602,12 @@
       cursor: grabbing !important;
       z-index: 90 !important;
       filter: drop-shadow(0 20px 28px rgba(0, 0, 0, 0.36));
+      will-change: transform;
+    }
+
+    .book-item.is-book-dragging .book-hardcover {
+      transform: none !important;
+      transition: none !important;
     }
 
     /* Realistic Flat-Lay Canva Hardcover Book Cover */
@@ -1774,9 +1780,9 @@
       <!-- Doodle 1: Yellow & Orange Crayon Stars (Left) -->
       <div class="drag-item pointer-events-auto"
            data-on-white-page="true"
-           style="left: 1.0%; top: 380px; width: 8.6%; z-index: 24;"
+           style="left: 1.6%; top: 375px; width: 8.8%; z-index: 24;"
            title="Crayon Stars ★ (Drag me!)">
-        <img src="stickers/doodle_yellow_stars.png?v=2" alt="Yellow Crayon Stars Doodle" class="w-full h-auto block pointer-events-none">
+        <img src="stickers/doodle_yellow_stars.png?v=3" alt="Yellow Crayon Stars Doodle" class="w-full h-auto block pointer-events-none">
       </div>
 
       <!-- Doodle 2: Pink Crayon Swirl (Bottom-Left) -->
@@ -2116,13 +2122,13 @@
               </div>
             </div>
 
-            <!-- BOTTOM SQUARE POLAROID FRAME (THE POLE -> OPENS PHOTO ESSAY BOOK AT THIS PHOTO!) -->
-            <div onclick="openPhotoBookAtPhoto('photo_essay', 'photos/Photo Essay/MOR_FIVE_4.jpg')"
-                 title="Utility Pole (Photo Essay) • Click to open in Photo Essay book!"
+            <!-- BOTTOM SQUARE POLAROID FRAME (SUBWAY SKATER -> OPENS ENVIRONMENT BOOK AT THIS PHOTO!) -->
+            <div onclick="openPhotoBookAtPhoto('environment', 'photos/Environment/MOR_ENV_02_SubwaySkater.jpg')"
+                 title="Subway Transit with Board (Environment) • Click to open in Environment book!"
                  style="--base-rot: 2.4deg;"
                  class="jiggle-on-hover absolute left-[29.7%] top-[64.5%] w-[19.1%] h-[31.3%] cursor-pointer z-25 flex items-center justify-center">
               <div class="w-[77%] h-[74%] -mt-[6%] overflow-hidden rounded-[2px] shadow-inner bg-stone-900">
-                <img src="photos/Photo Essay/MOR_FIVE_4.jpg" alt="Photo Essay Print — Utility Pole" class="w-full h-full object-cover">
+                <img src="photos/Environment/MOR_ENV_02_SubwaySkater.jpg" alt="Environment Print — Subway Transit with Board" class="w-full h-full object-cover object-top">
               </div>
             </div>
 
@@ -2594,10 +2600,19 @@
       { src: 'photos/Photo Essay/MOR_FIVE_12.jpg', title: 'Photo Essay — Plate 12 (Abigail Morra / TMU)', info: 'Photo Essay Series • Toronto • (Abigail Morra / TMU)', book: 'photo_essay' },
       { src: 'photos/Photo Essay/MOR_FIVE_13.jpg', title: 'Photo Essay — Plate 13 (Abigail Morra / TMU)', info: 'Photo Essay Series • Toronto • (Abigail Morra / TMU)', book: 'photo_essay' },
 
-      // 4. MISCELLANEOUS (3 PHOTOS)
-      { src: 'photos/Miscellaneous/IMG_0052.JPG', title: 'Miscellaneous Study 01 (Abigail Morra / TMU)', info: 'Canon EOS Rebel T5i • 1/30 sec • f/5.6 • ISO-100', book: 'miscellaneous' },
-      { src: 'photos/Miscellaneous/IMG_0380.JPG', title: 'Miscellaneous Study 02 (Abigail Morra / TMU)', info: 'Canon EOS Rebel T5i • 1/1000 sec • f/5.0 • ISO-6400', book: 'miscellaneous' },
-      { src: 'photos/Miscellaneous/IMG_0915.JPG', title: 'Miscellaneous Study 03 (Abigail Morra / TMU)', info: '1/60 sec • f/1.6 • ISO-80 • (Abigail Morra / TMU)', book: 'miscellaneous' }
+      // 4. LIVE EVENTS (6 CONCERT PHOTOS)
+      { src: 'photos/Live Events/MOR_SEVEN_LiveEvent_01_CrowdSurge.jpg', title: 'Live Events — Crowd Surge (Abigail Morra / TMU)', info: 'Live Event Photography • Toronto • (Abigail Morra / TMU)', book: 'live_events' },
+      { src: 'photos/Live Events/MOR_SEVEN_LiveEvent_02_CobaltClap.jpg', title: 'Live Events — Cobalt Clap (Abigail Morra / TMU)', info: 'Live Event Photography • Toronto • (Abigail Morra / TMU)', book: 'live_events' },
+      { src: 'photos/Live Events/MOR_SEVEN_LiveEvent_03_AmberRig.jpg', title: 'Live Events — Amber Rig (Abigail Morra / TMU)', info: 'Live Event Photography • Toronto • (Abigail Morra / TMU)', book: 'live_events' },
+      { src: 'photos/Live Events/MOR_SEVEN_LiveEvent_04_EmeraldStrobe.jpg', title: 'Live Events — Emerald Strobe (Abigail Morra / TMU)', info: 'Live Event Photography • Toronto • (Abigail Morra / TMU)', book: 'live_events' },
+      { src: 'photos/Live Events/MOR_SEVEN_LiveEvent_05_IndigoVocal.jpg', title: 'Live Events — Indigo Vocal (Abigail Morra / TMU)', info: 'Live Event Photography • Toronto • (Abigail Morra / TMU)', book: 'live_events' },
+      { src: 'photos/Live Events/MOR_SEVEN_LiveEvent_06_CrimsonEncore.jpg', title: 'Live Events — Crimson Encore (Abigail Morra / TMU)', info: 'Live Event Photography • Toronto • (Abigail Morra / TMU)', book: 'live_events' },
+
+      // 6. ENVIRONMENT (4 SKATE PHOTOS)
+      { src: 'photos/Environment/MOR_ENV_01_SkateWalk.jpg', title: 'Environment — Night Skate Walk (Abigail Morra / TMU)', info: 'Environmental Portrait Series • Toronto • (Abigail Morra / TMU)', book: 'environment' },
+      { src: 'photos/Environment/MOR_ENV_02_SubwaySkater.jpg', title: 'Environment — Subway Transit with Board (Abigail Morra / TMU)', info: 'Environmental Portrait Series • Toronto • (Abigail Morra / TMU)', book: 'environment' },
+      { src: 'photos/Environment/MOR_ENV_03_OverpassOllie.jpg', title: 'Environment — Overpass Ollie (Abigail Morra / TMU)', info: 'Environmental Portrait Series • Toronto • (Abigail Morra / TMU)', book: 'environment' },
+      { src: 'photos/Environment/MOR_ENV_04_KickflipNight.jpg', title: 'Environment — Night Kickflip Under the Bridge (Abigail Morra / TMU)', info: 'Environmental Portrait Series • Toronto • (Abigail Morra / TMU)', book: 'environment' }
     ];
 
     // COFFEE TABLE BOOKS CATALOG (ALL PHOTO PROJECTS + STICKERS + GUESTBOOK, DRAGGABLE TO REORDER!)
@@ -2606,7 +2621,7 @@
         id: 'photo_essay',
         folder: 'photos/Photo Essay',
         cover: 'photos/Photo Essay/MOR_FIVE_12.jpg',
-        canvaCoverImg: 'stickers/book_cover_photo_essay.png?v=3',
+        canvaCoverImg: 'stickers/book_cover_photo_essay.png?v=4',
         title: 'Photo Essay',
         badge: '📖 photo essay',
         isUpcoming: false,
@@ -2619,7 +2634,7 @@
         id: 'general_spot_news',
         folder: 'photos/General or Spot News',
         cover: 'photos/General or Spot News/MOR_TWO_1.JPG.jpg',
-        canvaCoverImg: 'stickers/book_cover_spot_news.png?v=3',
+        canvaCoverImg: 'stickers/book_cover_spot_news.png?v=4',
         isUpcoming: false,
         title: 'Spot News',
         badge: '🗞️ spot news',
@@ -2632,7 +2647,7 @@
         id: 'sports',
         folder: 'photos/Sports',
         cover: 'photos/Sports/MOR_THREE_1.JPEG',
-        canvaCoverImg: 'stickers/book_cover_sports.png?v=3',
+        canvaCoverImg: 'stickers/book_cover_sports.png?v=4',
         title: 'Sports',
         badge: '⚡ sports',
         isUpcoming: false,
@@ -2642,25 +2657,13 @@
         borderCol: '#fecdd3'
       },
       {
-        id: 'miscellaneous',
-        folder: 'photos/Miscellaneous',
-        cover: 'photos/Miscellaneous/IMG_0052.JPG',
-        canvaCoverImg: 'stickers/book_cover_misc_blue.png?v=3',
-        title: 'Miscellaneous',
-        badge: '🎞️ misc',
-        isUpcoming: false,
-        themeColor: '#254a99',
-        coverBg: 'linear-gradient(145deg, #325cb4 0%, #1c397a 100%)',
-        innerBg: '#254a99',
-        borderCol: '#dbeafe'
-      },
-      {
         id: 'live_events',
         folder: 'photos/Live Events',
-        canvaCoverImg: 'stickers/book_cover_live_events.png?v=3',
+        cover: 'photos/Live Events/MOR_SEVEN_LiveEvent_05_IndigoVocal.jpg',
+        canvaCoverImg: 'stickers/book_cover_live_events.png?v=4',
         title: 'Live Events',
         badge: '🎶 live events',
-        isUpcoming: true,
+        isUpcoming: false,
         themeColor: '#4c2673',
         coverBg: 'linear-gradient(145deg, #5d318c 0%, #3b1c5c 100%)',
         innerBg: '#4c2673',
@@ -2669,26 +2672,15 @@
       {
         id: 'environment',
         folder: 'photos/Environment',
-        canvaCoverImg: 'stickers/book_cover_environment.png?v=3',
+        cover: 'photos/Environment/MOR_ENV_03_OverpassOllie.jpg',
+        canvaCoverImg: 'stickers/book_cover_environment.png?v=4',
         title: 'Environment',
         badge: '🌿 environment',
-        isUpcoming: true,
+        isUpcoming: false,
         themeColor: '#265c3a',
         coverBg: 'linear-gradient(145deg, #31734a 0%, #1d472c 100%)',
         innerBg: '#265c3a',
         borderCol: '#bbf7d0'
-      },
-      {
-        id: 'features',
-        folder: 'photos/Features',
-        canvaCoverImg: 'stickers/book_cover_features.png?v=3',
-        title: 'Features',
-        badge: '✨ features',
-        isUpcoming: true,
-        themeColor: '#a34f1c',
-        coverBg: 'linear-gradient(145deg, #bf6024 0%, #853d12 100%)',
-        innerBg: '#a34f1c',
-        borderCol: '#fed7aa'
       },
       {
         id: 'sticker_book',
@@ -3289,6 +3281,9 @@
       let dragging = false;
       let startX = 0;
       let startY = 0;
+      let lastClientX = 0;
+      let smoothRot = 0;
+      let lastSwapAt = 0;
       let moved = false;
 
       item.addEventListener('pointerdown', (e) => {
@@ -3299,13 +3294,15 @@
         booksShelfDragged = false;
         startX = e.clientX;
         startY = e.clientY;
+        lastClientX = e.clientX;
+        smoothRot = 0;
       });
 
       item.addEventListener('pointermove', (e) => {
         if (!dragging) return;
         let dx = e.clientX - startX;
         let dy = e.clientY - startY;
-        if (!moved && Math.hypot(dx, dy) > 7) {
+        if (!moved && Math.hypot(dx, dy) > 8) {
           moved = true;
           booksShelfDragged = true;
           try { item.setPointerCapture(e.pointerId); } catch (_) {}
@@ -3315,17 +3312,26 @@
         }
         if (!moved) return;
 
+        // Smooth velocity-based tilt (never jumps when swapping slots!)
+        const vx = e.clientX - lastClientX;
+        lastClientX = e.clientX;
+        const targetRot = Math.max(-5, Math.min(5, vx * 0.35));
+        smoothRot = smoothRot * 0.78 + targetRot * 0.22;
+
+        const now = performance.now();
         const shelf = document.getElementById('books-shelf');
-        if (shelf) {
+        if (shelf && now - lastSwapAt > 210) {
           const siblings = Array.from(shelf.querySelectorAll('.book-item'));
           const curIdx = siblings.indexOf(item);
 
           for (let i = 0; i < siblings.length; i++) {
             if (i === curIdx) continue;
             const sib = siblings[i];
+            // Skip siblings mid-FLIP so books never oscillate back and forth
+            if (sib.getAnimations && sib.getAnimations().length > 0) continue;
             const r = sib.getBoundingClientRect();
-            const padX = r.width * 0.12;
-            const padY = r.height * 0.12;
+            const padX = r.width * 0.22;
+            const padY = r.height * 0.18;
             if (
               e.clientX >= r.left + padX &&
               e.clientX <= r.right - padX &&
@@ -3364,8 +3370,9 @@
               startY += (newTop - oldTop);
               dx = e.clientX - startX;
               dy = e.clientY - startY;
+              lastSwapAt = now;
 
-              // Animate sibling books sliding into their new slots
+              // Animate sibling books smoothly sliding into their new slots
               prevRects.forEach((oldR, el) => {
                 const newR = el.getBoundingClientRect();
                 const sdx = oldR.left - newR.left;
@@ -3376,7 +3383,7 @@
                       { transform: `translate3d(${sdx}px, ${sdy}px, 0)` },
                       { transform: 'translate3d(0, 0, 0)' }
                     ],
-                    { duration: 240, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' }
+                    { duration: 260, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' }
                   );
                 }
               });
@@ -3387,22 +3394,37 @@
           }
         }
 
-        const rot = Math.max(-7, Math.min(7, dx * 0.06));
-        item.style.transform = `translate3d(${dx}px, ${dy - 6}px, 0) rotate(${rot}deg) scale(1.06)`;
+        item.style.transform = `translate3d(${dx}px, ${dy - 6}px, 0) rotate(${smoothRot.toFixed(2)}deg) scale(1.05)`;
       });
 
       const finishBookDrag = (e) => {
         if (!dragging) return;
         dragging = false;
         try { item.releasePointerCapture(e.pointerId); } catch (_) {}
-        item.classList.remove('is-book-dragging');
-        item.style.transition = '';
-        item.style.transform = '';
-        item.style.zIndex = '';
         if (moved) {
+          const currentTransform = item.style.transform || 'translate3d(0, -6px, 0) scale(1.05)';
+          item.classList.remove('is-book-dragging');
+          item.style.transition = '';
+          item.style.transform = '';
+          item.style.zIndex = '85';
+          // Smoothly glide the dropped book right into its final slot without rebuilding the shelf DOM
+          const settleAnim = item.animate(
+            [
+              { transform: currentTransform },
+              { transform: 'translate3d(0, 0, 0) rotate(0deg) scale(1)' }
+            ],
+            { duration: 240, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' }
+          );
+          settleAnim.onfinish = () => {
+            item.style.zIndex = '';
+          };
           playSparkleNote(1567.98, 0.022, 0.14);
-          renderBooks();
-          setTimeout(() => { booksShelfDragged = false; }, 80);
+          setTimeout(() => { booksShelfDragged = false; }, 100);
+        } else {
+          item.classList.remove('is-book-dragging');
+          item.style.transition = '';
+          item.style.transform = '';
+          item.style.zIndex = '';
         }
       };
 
@@ -4034,7 +4056,14 @@
     }
 
     function attachSavedBookPageStickers(leftPage, rightPage) {
-      // Stickers and crayon doodles stay strictly on the desk background behind all books!
+      const leftKey = `${currentBookId}__${currentPhotoSpreadIdx}__left`;
+      const rightKey = `${currentBookId}__${currentPhotoSpreadIdx}__right`;
+      if (BOOK_PAGE_STICKERS[leftKey]) {
+        BOOK_PAGE_STICKERS[leftKey].forEach((st) => leftPage.appendChild(st));
+      }
+      if (BOOK_PAGE_STICKERS[rightKey]) {
+        BOOK_PAGE_STICKERS[rightKey].forEach((st) => rightPage.appendChild(st));
+      }
     }
 
     function renderPhotoBookSpread(animDir) {
@@ -4567,7 +4596,52 @@
           }
         }
       }
-      return false;
+
+      if (!isPhotoBookOpen) return false;
+      const leftPage = document.getElementById('photo-page-left');
+      const rightPage = document.getElementById('photo-page-right');
+      if (!leftPage || !rightPage) return false;
+
+      const lRect = leftPage.getBoundingClientRect();
+      const rRect = rightPage.getBoundingClientRect();
+      const unionLeft = lRect.left - 18;
+      const unionRight = rRect.right + 18;
+      const unionTop = Math.min(lRect.top, rRect.top) - 18;
+      const unionBottom = Math.max(lRect.bottom, rRect.bottom) + 18;
+
+      if (cx < unionLeft || cx > unionRight || cy < unionTop || cy > unionBottom) {
+        return false;
+      }
+
+      const isRightSide = cx >= lRect.right;
+      const targetPage = isRightSide ? rightPage : leftPage;
+      const side = isRightSide ? 'right' : 'left';
+      const pRect = targetPage.getBoundingClientRect();
+      if (pRect.width <= 0 || pRect.height <= 0) return false;
+
+      const wPct = Math.max(10, Math.min(54, (dropW / pRect.width) * 100));
+      const actualWPx = (wPct / 100) * pRect.width;
+      const actualHPx = dropH || actualWPx;
+      const rawLeftPct = ((cx - pRect.left - actualWPx * 0.5) / pRect.width) * 100;
+      const rawTopPct = ((cy - pRect.top - actualHPx * 0.5) / pRect.height) * 100;
+      const lPct = Math.max(-8, Math.min(92, rawLeftPct));
+      const tPct = Math.max(-8, Math.min(90, rawTopPct));
+
+      removeStickerFromAllBookPages(el);
+      topStickerZ += 1;
+      el.style.position = 'absolute';
+      el.style.width = `${wPct.toFixed(2)}%`;
+      el.style.left = `${lPct.toFixed(2)}%`;
+      el.style.top = `${tPct.toFixed(2)}%`;
+      el.style.right = 'auto';
+      el.style.bottom = 'auto';
+      el.style.zIndex = topStickerZ;
+      targetPage.appendChild(el);
+
+      const pageKey = `${currentBookId}__${currentPhotoSpreadIdx}__${side}`;
+      if (!BOOK_PAGE_STICKERS[pageKey]) BOOK_PAGE_STICKERS[pageKey] = [];
+      BOOK_PAGE_STICKERS[pageKey].push(el);
+      return true;
     }
 
     function tryAttachStickerToWhitePage(el, cx, cy, dropW, dropH) {
@@ -5261,6 +5335,16 @@
 
         const updatedHeroRect = heroCanvas.getBoundingClientRect();
         const bookRect = document.getElementById('sticker-book-stage').getBoundingClientRect();
+        const pbSpread = isPhotoBookOpen ? document.getElementById('photo-book-spread') : null;
+        const pbRect = pbSpread ? pbSpread.getBoundingClientRect() : null;
+        const droppedOnPhotoBook = Boolean(
+          pbRect &&
+          pbRect.width > 0 &&
+          e.clientX >= pbRect.left - 18 &&
+          e.clientX <= pbRect.right + 18 &&
+          e.clientY >= pbRect.top - 18 &&
+          e.clientY <= pbRect.bottom + 18
+        );
         const droppedOutsideBook =
           e.clientX < bookRect.left + 20 ||
           e.clientY < bookRect.top + 20 ||
@@ -5270,7 +5354,7 @@
         if (movedDist < 8) {
           // Tapped in book -> stick onto blue canvas!
           placeStickerOnHeroCanvas(stickerData);
-        } else if (droppedOutsideBook || e.clientY <= updatedHeroRect.bottom + 90) {
+        } else if (droppedOnPhotoBook || droppedOutsideBook || e.clientY <= updatedHeroRect.bottom + 90) {
           // Dropped outside the Sticker Book (onto an open Photo Book page, White Page, or Blue Header)!
           placeStickerOnHeroCanvas(stickerData, e.clientX, e.clientY);
         }
