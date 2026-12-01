@@ -2666,7 +2666,7 @@
         id: 'environment',
         folder: 'photos/Environment',
         cover: 'photos/Environment/MOR_ENV_03_OverpassOllie.jpg',
-        canvaCoverImg: 'stickers/book_cover_environment.png?v=4',
+        canvaCoverImg: 'stickers/book_cover_environment.png?v=5',
         title: 'Environment',
         badge: '🛹 environment',
         isUpcoming: false,
@@ -3498,7 +3498,7 @@
       {
         id: 'seed_abi_1',
         author: 'Abigail',
-        note: 'welcome to my scrapbook & diary!! leave a little note, doodle, or sticker on this page so it stays in the book for everyone visiting ★',
+        note: 'welcome to my portfolio website! leave me a little note, doodle, or sticker on this page to check in and say hi so everyone who visits can see you stopped by ★',
         date: 'PINNED NOTE',
         doodle: ''
       }
@@ -3540,7 +3540,10 @@
             const byId = new Map();
             parsed.forEach((e) => {
               if (e && e.id) {
-                if (e.id === 'seed_abi_1') e.author = 'Abigail';
+                if (e.id === 'seed_abi_1') {
+                  e.author = 'Abigail';
+                  e.note = 'welcome to my portfolio website! leave me a little note, doodle, or sticker on this page to check in and say hi so everyone who visits can see you stopped by ★';
+                }
                 byId.set(e.id, e);
               }
             });
