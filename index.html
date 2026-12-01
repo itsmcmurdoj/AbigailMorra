@@ -2057,13 +2057,49 @@
                  style="--base-rot: -6deg;"
                  title="Blue beetle 🪲"></div>
 
-            <!-- YELLOW STICKY NOTE (COMING SOON + JIGGLES ON HOVER!) -->
-            <div class="jiggle-on-hover absolute left-[26.4%] top-[55.7%] w-[18.0%] h-[32.7%] z-25 flex items-center justify-center px-[1.4%] py-[1%] cursor-default"
+            <!-- YELLOW STICKY NOTE (INTERACTIVE 3 TRUTHS & A LIE QUIZ!) -->
+            <div class="jiggle-on-hover absolute left-[26.4%] top-[55.7%] w-[18.0%] h-[32.7%] z-25 flex flex-col justify-center px-[1.3%] py-[0.9%] cursor-default"
                  style="--base-rot: 2.5deg;">
-              <p class="font-handwriting text-stone-900 leading-none text-center"
-                 style="font-size: clamp(14px, 2.2vw, 32px);">
-                coming soon ...
-              </p>
+              <div id="abi-quiz-box" class="w-full h-full flex flex-col justify-between text-left select-none overflow-y-auto pr-0.5">
+                <div>
+                  <p class="font-cute font-bold text-stone-900 leading-none mb-[3%]"
+                     style="font-size: clamp(9px, 1.15vw, 17px);">
+                    3 truths &amp; a lie!
+                  </p>
+                  <p class="font-cute text-stone-700 leading-none mb-[4%]"
+                     style="font-size: clamp(7px, 0.82vw, 12px);">
+                    pick the lie 👀
+                  </p>
+                  <div class="flex flex-col gap-[2px] sm:gap-[3px]">
+                    <button type="button" onclick="checkAbiQuiz(this, false)"
+                            class="abi-quiz-opt flex items-start gap-1 text-left font-cute font-bold text-stone-900 hover:text-[#1800ad] leading-[1.12] transition-colors"
+                            style="font-size: clamp(7px, 0.88vw, 13px);">
+                      <span class="abi-quiz-box inline-block flex-shrink-0">☐</span>
+                      <span>i play the drums</span>
+                    </button>
+                    <button type="button" onclick="checkAbiQuiz(this, false)"
+                            class="abi-quiz-opt flex items-start gap-1 text-left font-cute font-bold text-stone-900 hover:text-[#1800ad] leading-[1.12] transition-colors"
+                            style="font-size: clamp(7px, 0.88vw, 13px);">
+                      <span class="abi-quiz-box inline-block flex-shrink-0">☐</span>
+                      <span>i collect "creepy" dolls (they're cute!)</span>
+                    </button>
+                    <button type="button" onclick="checkAbiQuiz(this, true)"
+                            class="abi-quiz-opt flex items-start gap-1 text-left font-cute font-bold text-stone-900 hover:text-[#1800ad] leading-[1.12] transition-colors"
+                            style="font-size: clamp(7px, 0.88vw, 13px);">
+                      <span class="abi-quiz-box inline-block flex-shrink-0">☐</span>
+                      <span>dropped my camera in lake ontario</span>
+                    </button>
+                    <button type="button" onclick="checkAbiQuiz(this, false)"
+                            class="abi-quiz-opt flex items-start gap-1 text-left font-cute font-bold text-stone-900 hover:text-[#1800ad] leading-[1.12] transition-colors"
+                            style="font-size: clamp(7px, 0.88vw, 13px);">
+                      <span class="abi-quiz-box inline-block flex-shrink-0">☐</span>
+                      <span>i can do bird calls</span>
+                    </button>
+                  </div>
+                </div>
+                <p id="abi-quiz-result" class="font-cute font-bold leading-[1.1] mt-[3%] min-h-[1.1em]"
+                   style="font-size: clamp(7px, 0.84vw, 12.5px);"></p>
+              </div>
             </div>
 
             <!-- TOP-RIGHT WINDOW WINE PORTRAIT (JIGGLES ON HOVER + OPENS FULLSCREEN LIGHTBOX!) -->
@@ -2072,12 +2108,16 @@
                  style="--base-rot: 1.5deg;"
                  class="jiggle-on-hover absolute left-[56.5%] top-[5.5%] w-[35.5%] h-[49.5%] cursor-pointer z-20 rounded"></div>
 
-            <!-- BOTTOM-RIGHT SPIRAL NOTEBOOK UNDER WINE PHOTO (COMING SOON!) -->
-            <div class="jiggle-on-hover absolute left-[55.6%] top-[63.2%] w-[38.6%] h-[30.5%] z-25 flex items-center justify-center px-[1.5%]"
+            <!-- BOTTOM-RIGHT SPIRAL NOTEBOOK UNDER WINE PHOTO (WHY PHOTOJOURNALISM!) -->
+            <div class="jiggle-on-hover absolute left-[55.6%] top-[63.2%] w-[38.6%] h-[30.5%] z-25 flex flex-col justify-center pl-[2.2%] pr-[8.5%] py-[1.2%]"
                  style="--base-rot: 1.2deg;">
-              <p class="font-handwriting text-stone-900 leading-none text-center"
-                 style="font-size: clamp(16px, 2.6vw, 38px);">
-                coming soon ...
+              <p class="font-cute font-bold text-[#1800ad] leading-none mb-[2%]"
+                 style="font-size: clamp(10px, 1.3vw, 19px);">
+                why photojournalism? ★
+              </p>
+              <p class="font-cute font-bold text-stone-900 leading-[1.22]"
+                 style="font-size: clamp(7.5px, 1.02vw, 15px);">
+                hi, i'm abigail — a 4th-year politics student at tmu. my older sister went to photo school &amp; i've always loved shooting with her, so mixing news with a camera felt right. i love telling stories (fiction &amp; non-fiction), and a creative elective is my favourite escape from essays to scratch that creative itch.
               </p>
             </div>
           </div>
@@ -2096,12 +2136,37 @@
                  style="--base-rot: 6deg;"
                  title="★ shiny star!"></div>
 
-            <!-- BOTTOM-LEFT VERTICAL LINED NOTEBOOK SHEET (COMING SOON!) -->
-            <div class="jiggle-on-hover absolute left-[5.5%] top-[42.8%] w-[21.5%] h-[41.5%] z-25 flex items-center justify-center p-[1.8%]"
+            <!-- BROWN KRAFT BANNER HEADER FOR SPREAD 2 -->
+            <div class="pointer-events-none absolute left-[6.5%] top-[7.5%] w-[35.0%] h-[21.5%] z-20 flex flex-col items-center justify-center text-center px-[1.5%]"
+                 style="transform: rotate(-3.2deg);">
+              <p class="font-cute font-bold text-stone-900 leading-none"
+                 style="font-size: clamp(13px, 2.25vw, 33px);">
+                fav shoots &amp; stories ★
+              </p>
+              <p class="font-cute font-bold text-stone-800/80 leading-tight mt-[1.5%]"
+                 style="font-size: clamp(7.5px, 0.95vw, 14px);">
+                (click the polaroids to open the books!)
+              </p>
+            </div>
+
+            <!-- BOTTOM-LEFT VERTICAL LINED NOTEBOOK SHEET (FAV ASSIGNMENTS & SHOOTS!) -->
+            <div class="jiggle-on-hover absolute left-[5.5%] top-[42.8%] w-[21.5%] h-[41.5%] z-25 flex flex-col justify-start pl-[2.2%] pr-[1.4%] pt-[2.2%] pb-[14%] overflow-y-auto"
                  style="--base-rot: -1.2deg;">
-              <p class="font-handwriting text-stone-900 leading-none text-center"
-                 style="font-size: clamp(14px, 2.2vw, 32px);">
-                coming soon ...
+              <p class="font-cute font-bold text-[#d93813] leading-none mb-[2%]"
+                 style="font-size: clamp(8.5px, 1.08vw, 16px);">
+                photo essay 🏠
+              </p>
+              <p class="font-cute font-bold text-stone-900 leading-[1.18] mb-[6%]"
+                 style="font-size: clamp(7px, 0.92vw, 13.5px);">
+                loved personifying a neighbourhood right between fiction &amp; non-fiction. that purple house screams at me to tell its story every time i walk by.
+              </p>
+              <p class="font-cute font-bold text-[#265c3a] leading-none mb-[2%]"
+                 style="font-size: clamp(8.5px, 1.08vw, 16px);">
+                environment 🛹
+              </p>
+              <p class="font-cute font-bold text-stone-900 leading-[1.18]"
+                 style="font-size: clamp(7px, 0.92vw, 13.5px);">
+                just walking around with friends &amp; capturing one of them doing what he loves — telling his story through photos.
               </p>
             </div>
 
@@ -2147,13 +2212,33 @@
                  alt="Abigail's Scrapbook Spread 3"
                  class="w-full h-full object-contain block pointer-events-none">
 
-            <!-- LEFT HORIZONTAL VINTAGE POSTCARD: "COMING SOON ..." -->
-            <div class="jiggle-on-hover absolute left-[6.5%] top-[48.0%] w-[37.5%] h-[42.0%] z-25 flex items-center justify-center p-[2.2%]"
+            <!-- LEFT HORIZONTAL VINTAGE POSTCARD (POSTCARD FROM TORONTO SIGN-OFF!) -->
+            <div class="jiggle-on-hover absolute left-[6.5%] top-[48.0%] w-[37.5%] h-[42.0%] z-25 grid grid-cols-2 gap-[4%] px-[2.4%] py-[2.8%]"
                  style="--base-rot: -1.0deg;">
-              <p class="font-handwriting text-stone-900 leading-none text-center"
-                 style="font-size: clamp(16px, 2.6vw, 38px);">
-                coming soon ...
-              </p>
+              <!-- Left Message Side -->
+              <div class="flex flex-col justify-end pb-[4%] pr-[2%] text-left">
+                <p class="font-cute font-bold text-[#be185d] leading-none mb-[5%]"
+                   style="font-size: clamp(9px, 1.25vw, 18px);">
+                  wish you were here! 💌
+                </p>
+                <p class="font-cute font-bold text-stone-900 leading-[1.2] mb-[6%]"
+                   style="font-size: clamp(7.5px, 0.98vw, 14.5px);">
+                  thanks for flipping through my little corner of toronto.
+                </p>
+                <p class="font-cute font-bold text-stone-800 leading-none"
+                   style="font-size: clamp(8px, 1.05vw, 15.5px);">
+                  — abigail &amp; gilbert 🐾
+                </p>
+              </div>
+              <!-- Right Address Lines Side -->
+              <div class="flex flex-col justify-end pb-[6%] pl-[4%] text-left">
+                <p class="font-cute font-bold text-stone-900 leading-[1.55]"
+                   style="font-size: clamp(7.5px, 0.96vw, 14px);">
+                  Abigail Morra<br>
+                  TMU • Toronto, ON<br>
+                  abigail.morra@torontomu.ca
+                </p>
+              </div>
             </div>
 
             <!-- TOP-RIGHT CHECKERED DISCO BALL (JIGGLES ON HOVER!) -->
@@ -2161,12 +2246,24 @@
                  style="--base-rot: 5deg;"
                  title="Disco ball 🪩✨"></div>
 
-            <!-- RIGHT SPIRAL NOTEBOOK: "COMING SOON ..." -->
-            <div class="jiggle-on-hover absolute left-[54.8%] top-[22.5%] w-[34.2%] h-[66.5%] z-25 flex items-center justify-center p-[2%]"
+            <!-- RIGHT SPIRAL NOTEBOOK (WHAT I LEARNED & WHAT'S NEXT!) -->
+            <div class="jiggle-on-hover absolute left-[54.8%] top-[22.5%] w-[34.2%] h-[66.5%] z-25 flex flex-col justify-center pl-[4.2%] pr-[4.5%] pt-[6%] pb-[3%]"
                  style="--base-rot: 1.4deg;">
-              <p class="font-handwriting text-stone-900 leading-none text-center"
-                 style="font-size: clamp(16px, 2.6vw, 38px);">
-                coming soon ...
+              <p class="font-cute font-bold text-[#1800ad] leading-tight mb-[4%]"
+                 style="font-size: clamp(11px, 1.55vw, 23px);">
+                what i learned &amp; what's next 🪩
+              </p>
+              <p class="font-cute font-bold text-stone-900 leading-[1.3] mb-[5%]"
+                 style="font-size: clamp(8.5px, 1.15vw, 17px);">
+                this class taught me it's way harder to capture an unposed moment than i ever thought — you really have to slow down, watch, and wait for it.
+              </p>
+              <p class="font-cute font-bold text-stone-900 leading-[1.3] mb-[5%]"
+                 style="font-size: clamp(8.5px, 1.15vw, 17px);">
+                somewhere along the way, i started noticing stories everywhere in everyday toronto.
+              </p>
+              <p class="font-cute font-bold text-stone-900 leading-[1.3]"
+                 style="font-size: clamp(8.5px, 1.15vw, 17px);">
+                i loved telling stories through photos and definitely want to keep carrying a camera wherever i go next ★
               </p>
             </div>
           </div>
@@ -4167,6 +4264,35 @@
       mount.appendChild(num);
 
       return mount;
+    }
+
+    function checkAbiQuiz(btnEl, isLie) {
+      const box = document.getElementById('abi-quiz-box');
+      const resultEl = document.getElementById('abi-quiz-result');
+      if (!box || !resultEl) return;
+
+      const checkSpan = btnEl.querySelector('.abi-quiz-box');
+      if (isLie) {
+        box.querySelectorAll('.abi-quiz-opt').forEach((b) => {
+          b.style.opacity = b === btnEl ? '1' : '0.6';
+        });
+        if (checkSpan) checkSpan.textContent = '☑';
+        btnEl.style.color = '#15803d';
+        btnEl.style.textDecoration = 'none';
+        resultEl.style.color = '#15803d';
+        resultEl.textContent = 'yep!! my camera stays dry ★';
+        playSparkleTwinkle();
+        const r = btnEl.getBoundingClientRect();
+        spawnSparkleParticle(r.left + r.width * 0.5, r.top + r.height * 0.5);
+        spawnSparkleParticle(r.left + r.width * 0.2, r.top);
+      } else {
+        if (checkSpan) checkSpan.textContent = '☒';
+        btnEl.style.color = '#b91c1c';
+        btnEl.style.textDecoration = 'line-through';
+        resultEl.style.color = '#b91c1c';
+        resultEl.textContent = 'nope, 100% true!! try again';
+        playSparkleNote(330, 0.025, 0.14);
+      }
     }
 
     function openLightboxOnPhoto(src) {
