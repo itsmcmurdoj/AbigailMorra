@@ -1,4 +1,4 @@
-const CACHE_NAME = 'abigail-portfolio-v50';
+const CACHE_NAME = 'abigail-portfolio-v51';
 const PRECACHE_ASSETS = [
   './',
   './index.html',
